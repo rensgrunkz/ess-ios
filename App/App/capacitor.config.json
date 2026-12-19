@@ -1,0 +1,15 @@
+{
+	"appId": "id.aven.hris.ess",
+	"appName": "Aven HRIS ESS",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true
+	},
+	"packageClassList": [
+		"FilesystemPlugin",
+		"SharePlugin"
+	]
+}
